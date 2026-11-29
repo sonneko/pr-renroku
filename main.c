@@ -4,7 +4,7 @@
 
 int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可変式？
 {
-    gtk_init(&argc, &argv); //gtkの初期化？ argcとargvは何者すかんく？
+    gtk_init();
     GtkBuilder *builder = gtk_builder_new(); //デザインつくるよ～的な？
 
     GError *error = NULL;
@@ -30,7 +30,7 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     GtkWidget *settings = GTK_WIDGET(gtk_builder_get_object(builder, "settings"));
     //GtkWidget * = GTK_WIDGET(gtk_builder_get_object(builder, ""));
 
-    
+
     /* CSS読みよ～　長すぎて目が痛くなるわ。*/
     GtkCssProvider *provider = gtk_css_provider_new();
     gtk_css_provider_load_from_path(provider, "./css/style.css");

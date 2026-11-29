@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<!DOCTYPE cambalache-project SYSTEM "cambalache-project.dtd">
-<!-- Created with Cambalache 1.0 -->
-<cambalache-project version="1.0.0" target_tk="gtk-4.0">
-  <css priority="600" is_global="1" filename="../css/style.css" sha256="8268d1fdfac149628f042e2696e73dcd1479a180d0c0c364f480cfb61910e7b2"/>
-  <ui filename="kiroku.ui" sha256="352ed8a64c2e45b03557f44afbd0b6c8273e03584c87c916318039dee0eb2ea4"/>
-</cambalache-project>
