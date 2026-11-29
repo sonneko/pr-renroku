@@ -2,13 +2,15 @@
 #include <stdbool.h>
 #include <stdio.h>
 
+static void on_menu_clicked();
+
 int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可変式？
 {
     gtk_init();
     GtkBuilder *builder = gtk_builder_new(); //デザインつくるよ～的な？
 
     GError *error = NULL;
-    if (!gtk_builder_add_from_file(builder, "./cambalache/kiroku.ui", &error)) {
+    if (!gtk_builder_add_from_file(builder, "./kiroku.ui", &error)) {
         g_printerr("UI読み込み失敗: %s\n", error->message);
         return 1;
     }
@@ -42,10 +44,27 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     /* 窓を出す！メインウィンドウしかないからこれだけで十分でしょう */
     gtk_window_present(GTK_WINDOW(window));
 
+    g_object_set_data(G_OBJECT(btn_home),     "page", "home");
+    g_object_set_data(G_OBJECT(btn_clock),    "page", "clock");
+    g_object_set_data(G_OBJECT(btn_records),  "page", "records");
+    g_object_set_data(G_OBJECT(btn_settings), "page", "settings");
+
+    g_signal_connect(btn_home, "clicked", G_CALLBACK(on_menu_clicked), main_stack);
+    g_signal_connect(btn_clock, "clicked", G_CALLBACK(on_menu_clicked), main_stack);
+    g_signal_connect(btn_records, "clicked", G_CALLBACK(on_menu_clicked), main_stack);
+    g_signal_connect(btn_settings, "clicked", G_CALLBACK(on_menu_clicked), main_stack);
+
     /* メインループ：窓が全部閉じるまでイベントを待ち続ける */
     while (g_list_model_get_n_items(gtk_window_get_toplevels()) > 0)
         g_main_context_iteration(NULL, TRUE);
 
     g_object_unref(builder); //片づけ
     return 0;
+}
+
+static void on_menu_clicked(GtkButton *button, gpointer user_data)
+{
+    GtkStack *stack = GTK_STACK(user_data);
+    const char *page = g_object_get_data(G_OBJECT(button), "page");
+    gtk_stack_set_visible_child_name(stack, page);
 }
