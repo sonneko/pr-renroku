@@ -54,8 +54,7 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     AppState app;
     app.stack = GTK_STACK(main_stack);
     app.current = btn_home;
-    gtk_stack_set_visible_child_name(app->stack, page);
-    gtk_widget_remove_css_class(GTK_WIDGET(btn_home), "open");
+    gtk_widget_add_css_class(btn_home, "open");   /* 起動時はホームが光る */
 
     g_object_set_data(G_OBJECT(btn_home),     "page", "home");
     g_object_set_data(G_OBJECT(btn_clock),    "page", "clock");
@@ -78,9 +77,10 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
 static void on_menu_clicked(GtkButton *button, gpointer user_data)
 {
     AppState *app = user_data;
-    GtkStack *stack = GTK_STACK(user_data);
     const char *page = g_object_get_data(G_OBJECT(button), "page");
-    gtk_stack_set_visible_child_name(app->stack, page);
-    app->current = GTK_WIDGET(button); //今の開いてるのこれだよ～って
-    gtk_widget_remove_css_class(GTK_WIDGET(button), "open");
+    
+    gtk_widget_remove_css_class(app->current, "open"); //前開いていたページの消す
+    gtk_widget_add_css_class(GTK_WIDGET(button), "open"); //これにopenつけーる
+    app->current = GTK_WIDGET(button);//記録もしっかり
+    gtk_stack_set_visible_child_name(app->stack, page); //実際に表示するページ変更
 }
