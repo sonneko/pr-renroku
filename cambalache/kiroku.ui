@@ -3,7 +3,7 @@
 <interface>
   <!-- interface-name kiroku.ui -->
   <requires lib="gtk" version="4.0"/>
-  <object class="GtkWindow">
+  <object class="GtkWindow" id="main_window">
     <property name="default-height">450</property>
     <property name="default-width">800</property>
     <property name="width-request">800</property>
@@ -17,7 +17,7 @@
                 <child>
                   <object class="GtkGrid">
                     <child>
-                      <object class="GtkButton">
+                      <object class="GtkButton" id="btn_home">
                         <property name="css-classes">menu_btn</property>
                         <property name="hexpand">True</property>
                         <property name="label">ホーム</property>
@@ -30,7 +30,7 @@
                       </object>
                     </child>
                     <child>
-                      <object class="GtkButton">
+                      <object class="GtkButton" id="btn_clock">
                         <property name="css-classes">menu_btn</property>
                         <property name="hexpand">True</property>
                         <property name="label">時計</property>
@@ -43,7 +43,7 @@
                       </object>
                     </child>
                     <child>
-                      <object class="GtkButton">
+                      <object class="GtkButton" id="btn_records">
                         <property name="css-classes">menu_btn</property>
                         <property name="hexpand">True</property>
                         <property name="label">記録</property>
@@ -56,7 +56,7 @@
                       </object>
                     </child>
                     <child>
-                      <object class="GtkButton">
+                      <object class="GtkButton" id="btn_settings">
                         <property name="css-classes">menu_btn</property>
                         <property name="hexpand">True</property>
                         <property name="label">設定</property>
@@ -109,9 +109,10 @@
           </object>
         </child>
         <child>
-          <object class="GtkStack">
+          <object class="GtkStack" id="main_stack">
             <child>
               <object class="GtkStackPage">
+                <property name="name">home</property>
                 <property name="child">
                   <object class="GtkBox">
                     <child>
@@ -147,6 +148,7 @@
             </child>
             <child>
               <object class="GtkStackPage">
+                <property name="name">clock</property>
                 <property name="child">
                   <object class="GtkBox">
                     <child>
@@ -182,6 +184,7 @@
             </child>
             <child>
               <object class="GtkStackPage">
+                <property name="name">records</property>
                 <property name="child">
                   <object class="GtkBox">
                     <child>
@@ -217,6 +220,7 @@
             </child>
             <child>
               <object class="GtkStackPage">
+                <property name="name">settings</property>
                 <property name="child">
                   <object class="GtkBox">
                     <child>
