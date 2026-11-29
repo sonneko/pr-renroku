@@ -1,0 +1,44 @@
+.big-label 
+{ 
+	font-size: 28px; 
+}
+
+.menu_btn
+{
+	border: none;
+	border-bottom: 1px solid #ddd;
+	background: transparent;
+	border-radius: 0px;
+	padding: 5px;
+	margin: 2px 18px 2px 18px;
+}
+
+.menu_btn:hover
+{
+	box-shadow: 1px 1px 5px #ddd;
+	border-radius: 8px;
+}
+
+frame > border 
+{ 
+	border: none; box-shadow: none; 
+}
+
+scrolledwindow undershoot 
+{
+	background: none;
+}
+
+
+*{
+	box-shadow: none;
+}
+
+.title_txt
+{
+	font-size: 24px;
+	padding: 10px;
+	margin: 2px;
+}
+
+

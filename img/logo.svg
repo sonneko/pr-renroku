@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="500" height="500" viewBox="0 0 132.29166 132.29167" version="1.1" id="svg1" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+  <defs id="defs1">
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath37">
+      <ellipse style="fill:#1fc27f;fill-opacity:0.79046;stroke-width:0.35805" id="ellipse37" cx="57.38073" cy="-71.788025" rx="29.144579" ry="29.554859" clip-path="none"/>
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath38">
+      <ellipse style="fill:#1fc27f;fill-opacity:0.79046;stroke-width:0.35805" id="ellipse38" cx="57.38073" cy="-71.788025" rx="29.144579" ry="29.554859" clip-path="none"/>
+    </clipPath>
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath39">
+      <ellipse style="fill:#1fc27f;fill-opacity:0.79046;stroke-width:0.35805" id="ellipse39" cx="57.38073" cy="-71.788025" rx="29.144579" ry="29.554859" clip-path="none"/>
+    </clipPath>
+  </defs>
+  <g id="layer1">
+    <ellipse style="fill:#1fc27f;fill-opacity:0.79046;stroke-width:0.358049" id="path1-8-6-4" cx="98.934319" cy="-87.510651" rx="29.144579" ry="29.554859" transform="matrix(-2.8872818,0.16731292,-0.23998125,-2.0134085,259.87537,-92.688381)" clip-path="url(#clipPath39)"/>
+    <ellipse style="fill:#1fc27f;fill-opacity:0.421466;stroke-width:0.358049" id="path1-8-1" cx="29.387594" cy="-81.780357" rx="29.144579" ry="29.554859" transform="matrix(-2.0836642,0.15202526,-0.17318723,-1.82944,151.41288,-84.693332)" clip-path="url(#clipPath38)"/>
+    <ellipse style="fill:#1fc27f;fill-opacity:0.515707;stroke-width:0.358049" id="path1-8-1-7" cx="16.055204" cy="-85.356781" rx="29.144579" ry="29.554859" transform="matrix(-2.0836642,0.15202526,-0.17318723,-1.82944,151.41288,-84.693332)" clip-path="url(#clipPath37)"/>
+  </g>
+</svg>
