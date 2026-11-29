@@ -9,21 +9,22 @@ WindowsとLinuxで動作します。※１
 - 機能2：簡単な説明
 
 ## 動作環境・前提条件
-- Node.js v20 以上
-- Python 3.11 以上
+- gcc、Meson、Ninja
+- GTK 4、SQLite 3
 
 ## インストール・セットアップ
+    git clone https://github.com/umaidango/seiroku.git
+    cd seiroku
+    meson setup build
+    meson compile -C build
+    ./build/kiroku
+
+## ビルド方法
 
 ```bash
-git clone https://github.com
-cd リポジトリ名
-npm install
-```
-
-## 使い方
-
-```bash
-
+meson setup build        # 最初に1回だけ（build フォルダに設定を生成）
+meson compile -C build   # 書き換えるたびにこれ
+./build/kiroku           # 実行
 ```
 
 具体的な操作手順や設定例があれば記載します。
