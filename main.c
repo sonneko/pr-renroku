@@ -2,7 +2,14 @@
 #include <stdbool.h>
 #include <stdio.h>
 
-static void on_menu_clicked();
+static void on_menu_clicked(GtkButton *button, gpointer user_data);
+
+typedef struct {
+    GtkStack *stack; //ページの束
+    GtkWidget *current; //開いてるページがどれかを表す
+    //ここから先にいろんな機能
+
+} AppState;
 
 int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可変式？
 {
@@ -44,15 +51,21 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     /* 窓を出す！メインウィンドウしかないからこれだけで十分でしょう */
     gtk_window_present(GTK_WINDOW(window));
 
+    AppState app;
+    app.stack = GTK_STACK(main_stack);
+    app.current = btn_home;
+    gtk_stack_set_visible_child_name(app->stack, page);
+    gtk_widget_remove_css_class(GTK_WIDGET(btn_home), "open");
+
     g_object_set_data(G_OBJECT(btn_home),     "page", "home");
     g_object_set_data(G_OBJECT(btn_clock),    "page", "clock");
     g_object_set_data(G_OBJECT(btn_records),  "page", "records");
     g_object_set_data(G_OBJECT(btn_settings), "page", "settings");
 
-    g_signal_connect(btn_home, "clicked", G_CALLBACK(on_menu_clicked), main_stack);
-    g_signal_connect(btn_clock, "clicked", G_CALLBACK(on_menu_clicked), main_stack);
-    g_signal_connect(btn_records, "clicked", G_CALLBACK(on_menu_clicked), main_stack);
-    g_signal_connect(btn_settings, "clicked", G_CALLBACK(on_menu_clicked), main_stack);
+    g_signal_connect(btn_home, "clicked", G_CALLBACK(on_menu_clicked), &app);
+    g_signal_connect(btn_clock, "clicked", G_CALLBACK(on_menu_clicked), &app);
+    g_signal_connect(btn_records, "clicked", G_CALLBACK(on_menu_clicked), &app);
+    g_signal_connect(btn_settings, "clicked", G_CALLBACK(on_menu_clicked), &app);
 
     /* メインループ：窓が全部閉じるまでイベントを待ち続ける */
     while (g_list_model_get_n_items(gtk_window_get_toplevels()) > 0)
@@ -64,7 +77,10 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
 
 static void on_menu_clicked(GtkButton *button, gpointer user_data)
 {
+    AppState *app = user_data;
     GtkStack *stack = GTK_STACK(user_data);
     const char *page = g_object_get_data(G_OBJECT(button), "page");
-    gtk_stack_set_visible_child_name(stack, page);
+    gtk_stack_set_visible_child_name(app->stack, page);
+    app->current = GTK_WIDGET(button); //今の開いてるのこれだよ～って
+    gtk_widget_remove_css_class(GTK_WIDGET(button), "open");
 }
