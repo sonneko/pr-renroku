@@ -13,19 +13,24 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
         return 1;
     }
 
-    /* ID取得群。uiファイルで付けたやつ！*/
+    //ID取得群。uiファイルで付けたやつ！
     GtkWidget *window = GTK_WIDGET(gtk_builder_get_object(builder, "main_window"));
     GtkWidget *main_stack = GTK_WIDGET(gtk_builder_get_object(builder, "main_stack"));
 
-    /*btn_~はメニューボタンたちのことですよん*/
+    //btn_~はメニューボタンたちのことですよん
     GtkWidget *btn_home = GTK_WIDGET(gtk_builder_get_object(builder, "btn_home"));
     GtkWidget *btn_clock = GTK_WIDGET(gtk_builder_get_object(builder, "btn_clock"));
     GtkWidget *btn_records = GTK_WIDGET(gtk_builder_get_object(builder, "btn_records"));
     GtkWidget *btn_settings = GTK_WIDGET(gtk_builder_get_object(builder, "btn_settings"));
+    
+    //ページたち
+    GtkWidget *home = GTK_WIDGET(gtk_builder_get_object(builder, "home"));
+    GtkWidget *clock = GTK_WIDGET(gtk_builder_get_object(builder, "clock"));
+    GtkWidget *records = GTK_WIDGET(gtk_builder_get_object(builder, "records"));
+    GtkWidget *settings = GTK_WIDGET(gtk_builder_get_object(builder, "settings"));
     //GtkWidget * = GTK_WIDGET(gtk_builder_get_object(builder, ""));
 
-
-
+    
     /* CSS読みよ～　長すぎて目が痛くなるわ。*/
     GtkCssProvider *provider = gtk_css_provider_new();
     gtk_css_provider_load_from_path(provider, "./css/style.css");
