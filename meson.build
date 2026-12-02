@@ -5,6 +5,6 @@ project('kiroku', 'c',
 gtk4 = dependency('gtk4')
 
 executable('kiroku',
-  'main.c',
+  'src/main.c',
   dependencies: gtk4,
   install: true)
