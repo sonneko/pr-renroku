@@ -23,7 +23,7 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     }
 
     //ID取得群。uiファイルで付けたやつ！
-    GtkWidget *window = GTK_WIDGET(gtk_buider_get_object(builder, "main_window"));
+    GtkWidget *window = GTK_WIDGET(gtk_builder_get_object(builder, "main_window"));
     GtkWidget *main_stack = GTK_WIDGET(gtk_builder_get_object(builder, "main_stack"));
 
     //btn_~はメニューボタンたちのことですよん
