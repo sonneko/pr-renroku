@@ -1,0 +1,30 @@
+name: CI
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install build and GTK dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            build-essential \
+            meson \
+            ninja-build \
+            pkg-config \
+            libgtk-4-dev \
+            xvfb \
+            dbus-x11
+
+      - name: Configure with Meson
+        run: meson setup builddir --buildtype=debug
+
+      - name: Build with Ninja
+        run: ninja -C builddir
+
+      - name: Run tests under Xvfb
+        run: xvfb-run -a dbus-run-session -- meson test -C builddir --print-errorlogs
