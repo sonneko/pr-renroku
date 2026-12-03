@@ -11,6 +11,14 @@ AIがコードを書く時代に、あえて自分でコードを書きたい人
 
 > 現在は開発初期（alpha前）です。画面表示とページ切り替えまで実装済みで、時計（集中タイマー）から順に作っています。
 
+## 画面イメージ
+
+![練録の画面イメージ（日本語）](docs/images/ui-ja.png)
+
+![Renroku UI concept (English)](docs/images/ui-en.png)
+
+※ コンセプトモックアップです。代理（AIエージェント）ページなど、まだ実装されていない画面も含みます。
+
 ## ミッション
 
 1. **AI Slop を食い止めること**
@@ -41,7 +49,7 @@ AIがコードを書く時代に、あえて自分でコードを書きたい人
 ## 技術スタック
 
 - 言語：C
-- UI：GTK 4（画面は Cambalache で作った `.ui` を GtkBuilder で読み込み）
+- UI：GTK 4（画面は [Cambalache](https://gitlab.gnome.org/jpu/cambalache) で作った `.ui` を GtkBuilder で読み込み）
 - 保存：SQLite
 - ビルド：Meson + Ninja
 - 対応 OS：Windows / Linux
