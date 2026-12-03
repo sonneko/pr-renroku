@@ -1,10 +1,8 @@
 <p align="center">
-  <img src="img/logo.svg" alt="練録 Renroku ロゴ" width="120">
+  <img src="docs/images/splash-ja.svg" alt="練録 Renroku — 開発のお供、そして相棒。" width="640">
 </p>
 
 # 練録（Renroku）
-
-**開発のお供、そして相棒。**
 
 AIがコードを書く時代に、あえて自分でコードを書きたい人のための開発アプリです。
 ローカル記録帳を土台に、開発の道具箱として育てていきます。
@@ -49,7 +47,7 @@ AIがコードを書く時代に、あえて自分でコードを書きたい人
 ## 技術スタック
 
 - 言語：C
-- UI：GTK 4（画面は [Cambalache](https://gitlab.gnome.org/jpu/cambalache) で作った `.ui` を GtkBuilder で読み込み）
+- UI：GTK 4（画面は Cambalache で作った `.ui` を GtkBuilder で読み込み）
 - 保存：SQLite
 - ビルド：Meson + Ninja
 - 対応 OS：Windows / Linux
