@@ -73,3 +73,5 @@ meson compile -C build   # ビルド
 
 協力者・コントリビューターを募集しています。
 Issue・Pull Request はもちろん、「使ってみた感想」だけでも歓迎です。
+
+コントリビュートの際には、[CONTRIBUTING.md](./CONTRIBUTING.md)をご覧ください。
