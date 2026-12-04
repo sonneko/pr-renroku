@@ -15,9 +15,9 @@ script: docs.js
 <a class="quick-card" href="https://github.com/umaidango/renroku">GitHub repository</a>
 </div>
 
-## Templates <span class="count" id="docs-count"></span>
+## All documents
 
-Starting points for new documents, shown in sync with the docs folder in the GitHub repository (update the repository and this page follows).
+Every Markdown file in the repository's docs folder can be read here (update the repository and this page follows).
 
 <div id="docs-browser">
 <noscript>The document list needs JavaScript. See the <a href="https://github.com/umaidango/renroku/tree/main/docs">docs folder on GitHub</a>.</noscript>
