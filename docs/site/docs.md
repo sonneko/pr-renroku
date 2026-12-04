@@ -15,9 +15,9 @@ script: docs.js
 <a class="quick-card" href="https://github.com/umaidango/renroku">GitHub リポジトリ</a>
 </div>
 
-## ひな型 <span class="count" id="docs-count"></span>
+## 一覧
 
-新しいドキュメントを書くときの骨組みです。GitHub リポジトリの docs フォルダと同期して表示しています（リポジトリ側を更新すれば、ここにも反映されます）。
+GitHub リポジトリの docs フォルダにある Markdown は、全部ここで読めます（リポジトリ側を更新すれば、ここにも反映されます）。
 
 <div id="docs-browser">
 <noscript>ドキュメント一覧の表示には JavaScript が必要です。<a href="https://github.com/umaidango/renroku/tree/main/docs">GitHub の docs フォルダ</a>をご覧ください。</noscript>
