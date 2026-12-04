@@ -9,8 +9,8 @@ script: docs.js
 ## Start here
 
 <div class="quick-grid">
-<a class="quick-card" href="https://github.com/umaidango/renroku/blob/main/README.md">README (overview & build)</a>
-<a class="quick-card" href="https://github.com/umaidango/renroku#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E5%AE%9F%E8%A1%8C">Build and run</a>
+<a class="quick-card" href="#docs-browser" data-doc="README.md">README (overview & build)</a>
+<a class="quick-card" href="#docs-browser" data-doc="README.md">Build and run</a>
 <a class="quick-card" href="releases.html">Releases</a>
 <a class="quick-card" href="https://github.com/umaidango/renroku">GitHub repository</a>
 </div>
