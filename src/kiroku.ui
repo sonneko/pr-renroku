@@ -171,6 +171,26 @@
                               <object class="GtkGrid">
                                 <child>
                                   <object class="GtkStack" id="clock_stack">
+                                    <child>
+                                      <object class="GtkStackPage">
+                                        <property name="child">
+                                          <object class="GtkBox" id="clock_page">
+                                            <property name="orientation">vertical</property>
+                                          </object>
+                                        </property>
+                                        <property name="name">clock_page</property>
+                                      </object>
+                                    </child>
+                                    <child>
+                                      <object class="GtkStackPage">
+                                        <property name="child">
+                                          <object class="GtkBox" id="timer_page">
+                                            <property name="orientation">vertical</property>
+                                          </object>
+                                        </property>
+                                        <property name="name">timer_page</property>
+                                      </object>
+                                    </child>
                                     <layout>
                                       <property name="column">0</property>
                                       <property name="column-span">1</property>
