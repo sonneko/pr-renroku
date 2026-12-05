@@ -46,3 +46,33 @@ scrolledwindow undershoot
 	border-radius: 8px;
     border-left: 2px solid #00ffa2;
 }
+
+.clock_txt {
+	font-size: 78px;
+}
+
+.toggle_btn_container {
+	border: 1px #D4D2D0 solid;
+	padding: 2px;
+	border-radius: 10px;
+	background: #E2E2E2;
+	margin-top: 4px;
+	margin-bottom: 4px;
+}
+
+.toggle_btn_container button{
+	border: none;
+	margin: 2px;
+	background: transparent;
+
+}
+
+.toggle_btn_container button:hover
+{
+	box-shadow: 1px 1px 5px #fff;
+	border-radius: 10px;
+}
+
+.toggle_open {
+	background: #fff;
+}

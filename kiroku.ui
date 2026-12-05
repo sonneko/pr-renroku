@@ -167,6 +167,45 @@
                         </child>
                         <child>
                           <object class="GtkBox">
+                            <child>
+                              <object class="GtkGrid">
+                                <child>
+                                  <object class="GtkStack">
+                                    <layout>
+                                      <property name="column">0</property>
+                                      <property name="column-span">1</property>
+                                      <property name="row">0</property>
+                                      <property name="row-span">1</property>
+                                    </layout>
+                                  </object>
+                                </child>
+                                <child>
+                                  <object class="GtkBox">
+                                    <property name="css-classes">toggle_btn_container</property>
+                                    <property name="halign">center</property>
+                                    <child>
+                                      <object class="GtkBox">
+                                        <child>
+                                          <object class="GtkButton">
+                                            <property name="label">時計</property>
+                                          </object>
+                                        </child>
+                                        <child>
+                                          <object class="GtkButton">
+                                            <property name="label">タイマー</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
+                                    <layout>
+                                      <property name="column">0</property>
+                                      <property name="row">1</property>
+                                      <property name="row-span">1</property>
+                                    </layout>
+                                  </object>
+                                </child>
+                              </object>
+                            </child>
                             <layout>
                               <property name="column">0</property>
                               <property name="column-span">1</property>
