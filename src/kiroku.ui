@@ -170,7 +170,7 @@
                             <child>
                               <object class="GtkGrid">
                                 <child>
-                                  <object class="GtkStack">
+                                  <object class="GtkStack" id="clock_stack">
                                     <layout>
                                       <property name="column">0</property>
                                       <property name="column-span">1</property>
@@ -186,12 +186,12 @@
                                     <child>
                                       <object class="GtkBox">
                                         <child>
-                                          <object class="GtkButton">
+                                          <object class="GtkButton" id="btn_mode_clock">
                                             <property name="label">時計</property>
                                           </object>
                                         </child>
                                         <child>
-                                          <object class="GtkButton">
+                                          <object class="GtkButton" id="btn_mode_timer">
                                             <property name="label">タイマー</property>
                                           </object>
                                         </child>
