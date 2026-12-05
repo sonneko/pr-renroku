@@ -24,7 +24,7 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     GtkBuilder *builder = gtk_builder_new(); //デザインつくるよ～的な？
 
     GError *error = NULL;
-    if (!gtk_builder_add_from_file(builder, "./kiroku.ui", &error)) {
+    if (!gtk_builder_add_from_file(builder, "./src/kiroku.ui", &error)) {
         g_printerr("UI読み込み失敗: %s\n", error->message);
         return 1;
     }
@@ -50,11 +50,13 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     GtkWidget *clock_stack = GTK_WIDGET(gtk_builder_get_object(builder, "clock_stack"));
     GtkWidget *btn_mode_clock = GTK_WIDGET(gtk_builder_get_object(builder, "btn_mode_clock"));
     GtkWidget *btn_mode_timer = GTK_WIDGET(gtk_builder_get_object(builder, "btn_mode_timer"));
+    GtkWidget *clock_page = GTK_WIDGET(gtk_builder_get_object(builder, "clock_page")); //**notice** clock(gtkbox) -> clock_page(gtkbox) || timer_page(gtkbox)って感じです～
+    GtkWidget *timer_page = GTK_WIDGET(gtk_builder_get_object(builder, "timer_page"));
 
 
     // CSS読みよ～　長すぎて目が痛くなるわ。
     GtkCssProvider *provider = gtk_css_provider_new();
-    gtk_css_provider_load_from_path(provider, "./css/style.css");
+    gtk_css_provider_load_from_path(provider, "./src/css/style.css");
     gtk_style_context_add_provider_for_display(
         gdk_display_get_default(),
         GTK_STYLE_PROVIDER(provider),
@@ -91,6 +93,8 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     
     ClockState clock;
     clock.stack = GTK_STACK(clock_stack);
+    clock.current = btn_mode_clock;
+    gtk_widget_add_css_class(btn_mode_clock, "toggle_open");
 
     /*
     時計メニュ☆
