@@ -91,9 +91,9 @@ int main (int argc, char *argv[]) //なんでargvだけ入れれるようが可�
     ☆時計メニュ
     */
     
-    ClockState clock;
-    clock.stack = GTK_STACK(clock_stack);
-    clock.current = btn_mode_clock;
+    ClockState clock_state;
+    clock_state.stack = GTK_STACK(clock_stack);
+    clock_state.current = btn_mode_clock;
     gtk_widget_add_css_class(btn_mode_clock, "toggle_open");
 
     /*
